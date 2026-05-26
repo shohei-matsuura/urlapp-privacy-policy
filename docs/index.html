@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URLメモ — リンクをさくっと保存</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', sans-serif;
+      background: #FFF4D6;
+      color: #1B1410;
+      min-height: 100vh;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 40px 16px;
+    }
+    .hero {
+      text-align: center;
+      max-width: 480px;
+    }
+    .icon {
+      width: 100px; height: 100px;
+      background: #fff; border: 3px solid #1B1410;
+      border-radius: 24px; box-shadow: 4px 4px 0 #1B1410;
+      margin: 0 auto 24px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 48px;
+      transform: rotate(-4deg);
+    }
+    h1 { font-size: 36px; font-weight: 900; letter-spacing: -1px; margin-bottom: 12px; }
+    .tagline { font-size: 16px; color: #594C42; margin-bottom: 40px; line-height: 1.7; }
+    .links { display: flex; flex-direction: column; gap: 12px; align-items: center; }
+    a.btn {
+      display: inline-block;
+      background: #fff; color: #1B1410;
+      border: 2px solid #1B1410; border-radius: 14px;
+      padding: 12px 28px;
+      font-weight: 700; font-size: 14px; text-decoration: none;
+      box-shadow: 3px 3px 0 #1B1410;
+      transition: transform 0.1s, box-shadow 0.1s;
+    }
+    a.btn:active { transform: translate(2px,2px); box-shadow: 1px 1px 0 #1B1410; }
+    .legal { margin-top: 48px; font-size: 13px; color: #9C8B7E; }
+    .legal a { color: #594C42; }
+    .legal a + a { margin-left: 16px; }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="icon">🔗</div>
+    <h1>URLメモ</h1>
+    <p class="tagline">気になるリンクをさくっと保存。<br>あとで読む、整理する、忘れない。</p>
+    <div class="links">
+      <a class="btn" href="#">📱 App Store でダウンロード</a>
+      <a class="btn" href="#">🤖 Google Play でダウンロード</a>
+    </div>
+    <div class="legal">
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="terms.html">利用規約</a>
+    </div>
+  </div>
+</body>
+</html>

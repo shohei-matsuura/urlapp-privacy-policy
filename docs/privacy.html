@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー — URLメモ</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', sans-serif;
+      background: #FFF4D6;
+      color: #1B1410;
+      line-height: 1.8;
+      padding: 0 16px 60px;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    header {
+      padding: 48px 0 32px;
+      border-bottom: 2px solid #1B1410;
+      margin-bottom: 40px;
+    }
+    .app-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: #fff; border: 2px solid #1B1410;
+      border-radius: 12px; padding: 6px 14px;
+      box-shadow: 2px 2px 0 #1B1410;
+      font-weight: 800; font-size: 13px;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 28px; font-weight: 900; letter-spacing: -0.5px; margin-bottom: 8px; }
+    .updated { font-size: 13px; color: #594C42; }
+    h2 {
+      font-size: 17px; font-weight: 800; margin: 36px 0 12px;
+      padding-left: 12px; border-left: 4px solid #1B1410;
+    }
+    p { margin-bottom: 12px; font-size: 15px; }
+    ul { margin: 8px 0 12px 20px; }
+    li { font-size: 15px; margin-bottom: 6px; }
+    .card {
+      background: #fff; border: 2px solid #1B1410;
+      border-radius: 16px; padding: 20px 24px;
+      box-shadow: 3px 3px 0 #1B1410;
+      margin: 20px 0;
+    }
+    .card-title { font-weight: 800; font-size: 14px; margin-bottom: 8px; color: #594C42; letter-spacing: 0.5px; }
+    a { color: #1B1410; }
+    footer {
+      margin-top: 60px; padding-top: 24px;
+      border-top: 2px solid #1B1410;
+      font-size: 13px; color: #594C42; text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="app-badge">🔗 URLメモ</div>
+      <h1>プライバシーポリシー</h1>
+      <p class="updated">最終更新日：2026年5月26日</p>
+    </header>
+
+    <p>本プライバシーポリシーは、URLメモ（以下「本アプリ」）が取り扱う情報について説明するものです。本アプリをご利用いただくことで、本ポリシーに同意したものとみなします。</p>
+
+    <h2>1. 収集する情報</h2>
+    <p>本アプリは、ユーザーが入力・保存したURL・タイトル・メモなどのデータを<strong>端末内にのみ</strong>保存します。これらのデータは外部サーバーに送信されず、第三者と共有されることはありません。</p>
+    <div class="card">
+      <div class="card-title">保存場所と内容</div>
+      <ul>
+        <li>保存URL・タイトル・説明文：端末内のSQLiteデータベース（外部送信なし）</li>
+        <li>アプリ設定（テーマ、APIキーなど）：端末内のローカルストレージ</li>
+        <li>カスタムアイコン画像：端末内のローカルファイル</li>
+      </ul>
+    </div>
+
+    <h2>2. 第三者サービスの利用</h2>
+    <p>本アプリは以下の第三者サービスを利用しており、各サービスのプライバシーポリシーが適用されます。</p>
+
+    <div class="card">
+      <div class="card-title">Google AdMob（広告配信）</div>
+      <p>無料ユーザー向けに広告を表示するために Google AdMob を使用しています。AdMob はデバイス情報や広告識別子を収集することがあります。</p>
+      <p>詳細：<a href="https://policies.google.com/privacy" target="_blank">Google プライバシーポリシー</a></p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">PostHog（匿名アナリティクス）</div>
+      <p>アプリの改善を目的として、機能の利用状況（画面の閲覧、URL保存の操作など）を匿名で収集しています。個人を特定できる情報は一切送信されません。</p>
+      <p>詳細：<a href="https://posthog.com/privacy" target="_blank">PostHog プライバシーポリシー</a></p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">RevenueCat（課金管理）</div>
+      <p>プレミアムプランの購入・管理に RevenueCat を使用しています。購入処理はApp Store / Google Playを通じて行われ、RevenueCatはサブスクリプション状態の管理のみを行います。クレジットカード情報などの決済情報は本アプリおよびRevenueCatには送信されません。</p>
+      <p>詳細：<a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat プライバシーポリシー</a></p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Google Gemini API（AIタイトル補完 ※任意）</div>
+      <p>ユーザーが設定画面でAPIキーを入力した場合に限り、URLのタイトル補完のためにGoogle Gemini APIを使用します。APIキーの入力は任意であり、入力しない場合この機能は動作しません。送信されるデータはURLと取得済みのタイトル情報のみです。</p>
+      <p>詳細：<a href="https://ai.google.dev/gemini-api/terms" target="_blank">Google AI 利用規約</a></p>
+    </div>
+
+    <h2>3. 広告について</h2>
+    <p>無料プランのユーザーにはGoogle AdMobによるバナー広告・ネイティブ広告が表示されます。プレミアムプランへのアップグレードにより、すべての広告を非表示にできます。</p>
+    <p>広告のパーソナライズを拒否したい場合は、端末の設定から「広告のパーソナライズをオプトアウト」することができます。</p>
+
+    <h2>4. お子様のプライバシー</h2>
+    <p>本アプリは13歳未満のお子様を対象としておらず、意図的に13歳未満の個人情報を収集することはありません。</p>
+
+    <h2>5. データの削除</h2>
+    <p>本アプリ内に保存されたすべてのデータは、アプリを端末からアンインストールすることで削除されます。外部サーバーにデータは存在しないため、削除依頼の手続きは不要です。</p>
+
+    <h2>6. ポリシーの変更</h2>
+    <p>本ポリシーは必要に応じて更新されることがあります。重要な変更がある場合はアプリのアップデートを通じてお知らせします。最新版は常に本ページに掲載されます。</p>
+
+    <h2>7. お問い合わせ</h2>
+    <p>本ポリシーに関するご質問は、以下のメールアドレスまでお問い合わせください。</p>
+    <div class="card">
+      <div class="card-title">開発者連絡先</div>
+      <p>メール：<a href="mailto:shouiyasaka.m@gmail.com">shouiyasaka.m@gmail.com</a></p>
+    </div>
+
+    <footer>
+      <p>© 2026 URLメモ &nbsp;|&nbsp; <a href="terms.html">利用規約</a></p>
+    </footer>
+  </div>
+</body>
+</html>
